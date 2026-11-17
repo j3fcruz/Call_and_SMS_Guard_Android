@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Call &amp; SMS Guard</string>
+    <string name="channel_messages">Messages</string>
+    <string name="channel_quarantine">Quarantine</string>
+    <string name="notif_new_message">New message</string>
+</resources>
